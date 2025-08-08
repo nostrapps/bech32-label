@@ -1,0 +1,36 @@
+{
+  "name": "bech32-label",
+  "version": "0.1.0",
+  "description": "Convert 32-byte public keys to DNS-safe bech32 labels for per-identity subdomains",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "bech32-label": "./bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bech32",
+    "dns",
+    "subdomain",
+    "public-key",
+    "identity",
+    "origin-isolation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nostrapps/bech32-label.git"
+  }
+}
